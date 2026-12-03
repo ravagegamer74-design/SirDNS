@@ -1,6 +1,6 @@
 {
-    "version": "7.3.0-RC10.3",
-    "message": "Nouvelle interface, R3 automatique, XMB fluide et reconnexion DNS optimisee.",
+    "version": "7.4.0-RC6",
+    "message": "Interface modernisee, langues sur Triangle, latence DNS, favoris et nouveaux jeux.",
     "mandatory": false,
     "latest_pkg": "https://github.com/ravagegamer74-design/SirDNS/releases/latest/download/SirDNS.pkg",
     "profiles_version": "1.1.0",
