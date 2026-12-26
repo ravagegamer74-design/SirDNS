@@ -3,96 +3,96 @@
     "online": true,
     "players": 0,
     "games": 0,
-    "updated": "2026-12-26T19:23:07.035891+00:00"
+    "updated": "2026-12-26T22:52:33.501277+00:00"
   },
   "Killzone 2": {
     "online": true,
-    "players": 4,
+    "players": 37,
     "games": 1,
-    "updated": "2026-12-26T19:23:07.591300+00:00"
+    "updated": "2026-12-26T22:52:33.868811+00:00"
   },
   "Killzone 3": {
     "online": true,
-    "players": 6,
+    "players": 11,
     "games": 1,
-    "updated": "2026-12-26T19:23:07.831075+00:00"
+    "updated": "2026-12-26T22:52:34.059171+00:00"
   },
   "Resistance: Fall of Man": {
     "online": true,
-    "players": 2,
-    "games": 1,
-    "updated": "2026-12-26T19:23:08.065719+00:00"
+    "players": 0,
+    "games": 0,
+    "updated": "2026-12-26T22:52:34.224667+00:00"
   },
   "Resistance 2": {
     "online": true,
-    "players": 7,
+    "players": 8,
     "games": 0,
-    "updated": "2026-12-26T19:23:08.219478+00:00"
+    "updated": "2026-12-26T22:52:34.402219+00:00"
   },
   "MotorStorm": {
     "online": true,
-    "players": 2,
+    "players": 3,
     "games": 1,
-    "updated": "2026-12-26T19:23:08.441259+00:00"
+    "updated": "2026-12-26T22:52:34.574405+00:00"
   },
   "MotorStorm Pacific Rift": {
     "online": true,
     "players": 0,
     "games": 0,
-    "updated": "2026-12-26T19:23:08.633436+00:00"
+    "updated": "2026-12-26T22:52:34.757332+00:00"
   },
   "MotorStorm Apocalypse": {
     "online": true,
-    "players": 6,
+    "players": 5,
     "games": 1,
-    "updated": "2026-12-26T19:23:08.817918+00:00"
+    "updated": "2026-12-26T22:52:34.974551+00:00"
   },
   "SOCOM Confrontation": {
     "online": true,
     "players": 0,
     "games": 0,
-    "updated": "2026-12-26T19:23:08.963333+00:00"
+    "updated": "2026-12-26T22:52:35.179195+00:00"
   },
   "NBA '07": {
     "online": true,
     "players": 0,
     "games": 0,
-    "updated": "2026-12-26T19:23:09.128735+00:00"
+    "updated": "2026-12-26T22:52:35.370013+00:00"
   },
   "PlayStation Home": {
     "online": true,
     "players": 0,
     "games": 0,
-    "updated": "2026-12-26T19:23:09.318062+00:00"
+    "updated": "2026-12-26T22:52:35.562558+00:00"
   },
   "WWE 2K14": {
     "online": true,
     "players": 0,
     "games": null,
-    "updated": "2026-12-26T19:23:10.857312+00:00"
+    "updated": "2026-12-26T22:52:37.062327+00:00"
   },
   "WWE '13": {
     "online": true,
     "players": 0,
     "games": null,
-    "updated": "2026-12-26T19:23:10.857312+00:00"
+    "updated": "2026-12-26T22:52:37.062327+00:00"
   },
   "WWE '12": {
     "online": true,
     "players": 0,
     "games": null,
-    "updated": "2026-12-26T19:23:10.857312+00:00"
+    "updated": "2026-12-26T22:52:37.062327+00:00"
   },
   "Lucha AAA": {
     "online": true,
     "players": 0,
     "games": null,
-    "updated": "2026-12-26T19:23:10.857312+00:00"
+    "updated": "2026-12-26T22:52:37.062327+00:00"
   },
   "TNA iMPACT!": {
     "online": true,
     "players": 0,
     "games": null,
-    "updated": "2026-12-26T19:23:10.857312+00:00"
+    "updated": "2026-12-26T22:52:37.062327+00:00"
   }
 }
